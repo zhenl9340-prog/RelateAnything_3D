@@ -7,7 +7,7 @@
 | 模型/适配源码、原许可证、测试、查看器源码 | Git |
 | smoke / 32+10+4 场景 manifest、冻结划分、预测图、汇总指标、损失 JSONL | Git 的 `data/` 与 `outputs/adapt3d/` |
 | 313 个公开候选场景索引 | `outputs/adapt3d/public-all-20261030/`；RGB 仅打包实际固定实验子集 |
-| 首版 smoke、单场景 B/C、upright B/C、多场景 B/C：共 7 个 `adapted.pt` | Release `adapt3d-trained-weights.tar.gz` |
+| 首版 smoke、单场景 B/C、upright B/C、多场景 B/C：共 7 个 `adapted.pt` | Release `adapt3d-trained-weights.tar.zst.part-*` |
 | 固定实验使用的 `images.npy`，必要 `instance_masks.npy` 与来源说明 | Release `adapt3d-reproduction-inputs.tar.gz` |
 | 可直接浏览的完整网页、图像、采样点云、预测数据 | Release `adapt3d-viewer-snapshot.tar.gz` |
 | 原发布模型及文本资源 | 相邻 RelateAnything 仓库的 Release |
@@ -70,3 +70,13 @@ PY
 重新执行 `multiscene prepare` 还需要 RGB2SSG comparison20 的 HDF5、train/validation/test splits 与 `3DSSG-training/upstream/files/3RScan.json`；这些全量准备输入未打包。已冻结的选中 manifest 和原结果足够查看本次比较及通过通用训练器复现选中场景。
 
 MetaCam 标签包含用户确认关系与辅助草稿，来源状态在 manifest/annotation 与结果中保留，不能当作全部人工核验的正式基准。训练权重使用 `torch.load(..., weights_only=False)` 的既有恢复路径，只应加载本 Release 校验后的可信文件。
+
+## 分卷权重包
+
+7 份权重以 zstd 长窗口无损压缩，拆为 6 个按 `part-001` 至 `part-006` 排序的分卷。先用 SHA256SUMS 校验所有分卷，再从三维仓库根目录恢复（需要系统安装 zstd，解压约需 512 MiB 窗口内存）：
+
+```bash
+cat downloads/adapt3d-trained-weights.tar.zst.part-* | zstd -dc --long=29 | tar -xf -
+```
+
+合并压缩包整体 SHA256 和 7 个恢复文件各自的 SHA256 也保存在 release-manifest.json。发布前已实际解压并逐个核对所有原始检查点，字节完全一致。分卷只是传输方式，不改变模型格式、参数或加载流程。

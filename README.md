@@ -65,7 +65,7 @@ Release `snapshot-2026-11-12` 包含：7 份训练权重、固定实验实际读
 gh release download snapshot-2026-11-12 --repo zhenl9340-prog/RelateAnything_3D --dir downloads
 (cd downloads && sha256sum -c SHA256SUMS)
 # 在本三维仓库根目录恢复相对路径：
-tar -xzf downloads/adapt3d-trained-weights.tar.gz
+cat downloads/adapt3d-trained-weights.tar.zst.part-* | zstd -dc --long=29 | tar -xf -
 tar -xzf downloads/adapt3d-viewer-snapshot.tar.gz
 # 输入包从 SSG 父目录布局开始，按恢复文档解压。
 ```

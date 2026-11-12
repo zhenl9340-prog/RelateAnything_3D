@@ -1,38 +1,4 @@
 {
-  "adapt3d-trained-weights.tar.gz": {
-    "bytes": 1350042084,
-    "sha256": "8cbefca592ef5c92753e5bf8014d180f1535c18b4f2c480733f4128ccc78c800",
-    "files": [
-      {
-        "path": "outputs/adapt3d/comparison-20261029-01/B-2d/adapted.pt",
-        "bytes": 207228479
-      },
-      {
-        "path": "outputs/adapt3d/comparison-20261029-01/C-3d/adapted.pt",
-        "bytes": 207779505
-      },
-      {
-        "path": "outputs/adapt3d/multiscene-20261030-01/B-2d/adapted.pt",
-        "bytes": 207242495
-      },
-      {
-        "path": "outputs/adapt3d/multiscene-20261030-01/C-3d/adapted.pt",
-        "bytes": 207793521
-      },
-      {
-        "path": "outputs/adapt3d/smoke-20261029-03/adapted.pt",
-        "bytes": 207779377
-      },
-      {
-        "path": "outputs/adapt3d/upright-20261029-01/B-2d/adapted.pt",
-        "bytes": 207228543
-      },
-      {
-        "path": "outputs/adapt3d/upright-20261029-01/C-3d/adapted.pt",
-        "bytes": 207779569
-      }
-    ]
-  },
   "adapt3d-reproduction-inputs.tar.gz": {
     "bytes": 221444105,
     "sha256": "12986dbad45d19651ae3c64ccfe9db41ece721848edef25969ab4d1cbaef5871",
@@ -5088,5 +5054,79 @@
         "bytes": 10725
       }
     ]
+  },
+  "adapt3d-trained-weights.tar.zst": {
+    "bytes": 704748286,
+    "sha256": "b2350d17a609239b00a66e9af18d6003907bd7646eaeedb17f2acd6dbbe3a8b5",
+    "files": [
+      {
+        "path": "outputs/adapt3d/comparison-20261029-01/B-2d/adapted.pt",
+        "bytes": 207228479,
+        "sha256": "836eb076919062b89946355e2bfd1656d8fbfdbbafc15687cab4155fb30f9f2a"
+      },
+      {
+        "path": "outputs/adapt3d/comparison-20261029-01/C-3d/adapted.pt",
+        "bytes": 207779505,
+        "sha256": "fa140d7a17e7c41cb38c131cce87f27526523fb1a6d7dd23a0ae635c8214922c"
+      },
+      {
+        "path": "outputs/adapt3d/multiscene-20261030-01/B-2d/adapted.pt",
+        "bytes": 207242495,
+        "sha256": "11d3c410a83081e430aa6b8cc8ef6e058093f2c51edb0780b4ff5f004716283a"
+      },
+      {
+        "path": "outputs/adapt3d/multiscene-20261030-01/C-3d/adapted.pt",
+        "bytes": 207793521,
+        "sha256": "e6d6cc8a8cf17234b0b53940e6dc3539b605f5dace6a554dbd816c95c78c2ee7"
+      },
+      {
+        "path": "outputs/adapt3d/smoke-20261029-03/adapted.pt",
+        "bytes": 207779377,
+        "sha256": "732d085a1e37ca1e9f9400ccc2c97cb8a6241722b9a76737e66b44447be81a6a"
+      },
+      {
+        "path": "outputs/adapt3d/upright-20261029-01/B-2d/adapted.pt",
+        "bytes": 207228543,
+        "sha256": "8a7bdd8b5f1bd968dcdb55a19d3f6ba272949cbb61e411b730494505e6d9fa29"
+      },
+      {
+        "path": "outputs/adapt3d/upright-20261029-01/C-3d/adapted.pt",
+        "bytes": 207779569,
+        "sha256": "3de5f6448aaaa63a40010df581107c45a03a316ade97d4a3f8dc153b078142e2"
+      }
+    ],
+    "parts": [
+      {
+        "name": "adapt3d-trained-weights.tar.zst.part-001",
+        "bytes": 134217728,
+        "sha256": "65e73b5877ebc13abb2facc75d3a55d449d7e15b7145bed3fcd26cf085af6d04"
+      },
+      {
+        "name": "adapt3d-trained-weights.tar.zst.part-002",
+        "bytes": 134217728,
+        "sha256": "37d61362cfb6762f9ab58957a7aacc1a25cc7d1fe5aadf259f22eb28427d8dd9"
+      },
+      {
+        "name": "adapt3d-trained-weights.tar.zst.part-003",
+        "bytes": 134217728,
+        "sha256": "3b4cc840a917bfc88f995eb9950cfd2a2d6f1271d801b319b456a3158eea7ce7"
+      },
+      {
+        "name": "adapt3d-trained-weights.tar.zst.part-004",
+        "bytes": 134217728,
+        "sha256": "7c0c6e492a0db8e6164b4fbfd8630af13a74449d9c96d4eab5805e0af6fe5c24"
+      },
+      {
+        "name": "adapt3d-trained-weights.tar.zst.part-005",
+        "bytes": 134217728,
+        "sha256": "002d3ba33e566b64ffe740b1e44cfd45df1d630130e2c0c43f513c338a10561b"
+      },
+      {
+        "name": "adapt3d-trained-weights.tar.zst.part-006",
+        "bytes": 33659646,
+        "sha256": "18411c1f4a02a13282bf487f9b4049d336eb9c23dfa8d9549e40b66ef4f2f858"
+      }
+    ],
+    "compression": "zstd, long window 29; concatenate parts in lexical order before decompression"
   }
 }
