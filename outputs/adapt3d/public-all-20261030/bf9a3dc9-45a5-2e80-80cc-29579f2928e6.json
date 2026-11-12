@@ -1,0 +1,403 @@
+{
+  "scene_id": "bf9a3dc9-45a5-2e80-80cc-29579f2928e6",
+  "split": "train",
+  "source_prediction": "/workspace/outputs/compact_views_20260929/scenes/bf9a3dc9-45a5-2e80-80cc-29579f2928e6/prediction",
+  "frame_ids": [
+    49,
+    50,
+    52,
+    53,
+    56,
+    58,
+    59,
+    64
+  ],
+  "classes": [
+    "wall",
+    "floor",
+    "cabinet",
+    "bed",
+    "chair",
+    "sofa",
+    "table",
+    "door",
+    "window",
+    "bookshelf",
+    "picture",
+    "counter",
+    "desk",
+    "curtain",
+    "refridgerator",
+    "shower curtain",
+    "toilet",
+    "sink",
+    "bathtub",
+    "otherfurniture"
+  ],
+  "predicates": [
+    "attached to",
+    "build in",
+    "connected to",
+    "hanging on",
+    "part of",
+    "standing on",
+    "supported by",
+    "same part"
+  ],
+  "nodes": [
+    {
+      "pred_id": 12,
+      "gt_id": 1,
+      "label": "floor",
+      "bbox3d": [
+        [
+          0.08723214268684387,
+          -1.06411612033844,
+          0.6037797927856445
+        ],
+        [
+          0.2612634599208832,
+          0.10904932022094727,
+          1.1646193265914917
+        ]
+      ]
+    },
+    {
+      "pred_id": 13,
+      "gt_id": 1,
+      "label": "floor",
+      "bbox3d": [
+        [
+          -0.25066521763801575,
+          -1.176432490348816,
+          -0.05596590042114258
+        ],
+        [
+          0.40464624762535095,
+          0.38252437114715576,
+          1.4524304866790771
+        ]
+      ]
+    },
+    {
+      "pred_id": 16,
+      "gt_id": 3,
+      "label": "wall",
+      "bbox3d": [
+        [
+          -0.4232962727546692,
+          -0.9785125851631165,
+          -0.2123076319694519
+        ],
+        [
+          0.32499754428863525,
+          -0.8398022055625916,
+          0.5877364277839661
+        ]
+      ]
+    },
+    {
+      "pred_id": 18,
+      "gt_id": 3,
+      "label": "wall",
+      "bbox3d": [
+        [
+          -0.4054339677095413,
+          -0.9759365022182465,
+          -0.24004268646240234
+        ],
+        [
+          0.3153076618909836,
+          -0.3913690149784088,
+          0.5333379507064819
+        ]
+      ]
+    }
+  ],
+  "relationships": [
+    [
+      16,
+      12,
+      "attached to"
+    ],
+    [
+      16,
+      13,
+      "attached to"
+    ],
+    [
+      18,
+      12,
+      "attached to"
+    ],
+    [
+      18,
+      13,
+      "attached to"
+    ],
+    [
+      12,
+      13,
+      "same part"
+    ],
+    [
+      13,
+      12,
+      "same part"
+    ],
+    [
+      16,
+      18,
+      "same part"
+    ],
+    [
+      18,
+      16,
+      "same part"
+    ]
+  ],
+  "view_boxes": {
+    "0": [
+      {
+        "pred_id": 12,
+        "box": [
+          325,
+          166,
+          439,
+          242
+        ]
+      },
+      {
+        "pred_id": 13,
+        "box": [
+          151,
+          0,
+          504,
+          323
+        ]
+      }
+    ],
+    "1": [
+      {
+        "pred_id": 12,
+        "box": [
+          286,
+          201,
+          457,
+          297
+        ]
+      },
+      {
+        "pred_id": 13,
+        "box": [
+          239,
+          0,
+          504,
+          294
+        ]
+      }
+    ],
+    "2": [
+      {
+        "pred_id": 13,
+        "box": [
+          237,
+          0,
+          504,
+          336
+        ]
+      }
+    ],
+    "3": [
+      {
+        "pred_id": 13,
+        "box": [
+          238,
+          0,
+          504,
+          336
+        ]
+      }
+    ],
+    "4": [
+      {
+        "pred_id": 13,
+        "box": [
+          291,
+          0,
+          504,
+          336
+        ]
+      },
+      {
+        "pred_id": 16,
+        "box": [
+          91,
+          0,
+          374,
+          336
+        ]
+      },
+      {
+        "pred_id": 18,
+        "box": [
+          35,
+          0,
+          185,
+          283
+        ]
+      }
+    ],
+    "5": [
+      {
+        "pred_id": 13,
+        "box": [
+          343,
+          0,
+          504,
+          336
+        ]
+      },
+      {
+        "pred_id": 16,
+        "box": [
+          107,
+          0,
+          389,
+          336
+        ]
+      },
+      {
+        "pred_id": 18,
+        "box": [
+          17,
+          0,
+          152,
+          334
+        ]
+      }
+    ],
+    "6": [
+      {
+        "pred_id": 13,
+        "box": [
+          315,
+          7,
+          504,
+          336
+        ]
+      },
+      {
+        "pred_id": 16,
+        "box": [
+          149,
+          0,
+          436,
+          336
+        ]
+      },
+      {
+        "pred_id": 18,
+        "box": [
+          0,
+          0,
+          427,
+          289
+        ]
+      }
+    ],
+    "7": [
+      {
+        "pred_id": 13,
+        "box": [
+          228,
+          0,
+          504,
+          336
+        ]
+      }
+    ]
+  },
+  "gt_relationships": [
+    [
+      3,
+      1,
+      "attached to"
+    ],
+    [
+      4,
+      3,
+      "hanging on"
+    ],
+    [
+      5,
+      3,
+      "hanging on"
+    ],
+    [
+      6,
+      1,
+      "attached to"
+    ],
+    [
+      7,
+      6,
+      "attached to"
+    ],
+    [
+      8,
+      6,
+      "attached to"
+    ],
+    [
+      9,
+      1,
+      "attached to"
+    ],
+    [
+      10,
+      3,
+      "attached to"
+    ],
+    [
+      10,
+      6,
+      "attached to"
+    ],
+    [
+      10,
+      9,
+      "attached to"
+    ],
+    [
+      11,
+      1,
+      "standing on"
+    ],
+    [
+      16,
+      6,
+      "connected to"
+    ],
+    [
+      30,
+      3,
+      "hanging on"
+    ],
+    [
+      31,
+      9,
+      "attached to"
+    ],
+    [
+      32,
+      6,
+      "attached to"
+    ]
+  ],
+  "coordinate_frame": "IGGT_native",
+  "geometry_alignment": "none",
+  "input_scope": "inherited_GT_filtered_predicted_instance_subgraph",
+  "GT_assisted_selection": true,
+  "source_manifest_sha256": "21ec10f0cdac419fe8a0fc50d12fbf913945ae2b60bd08cd6e39fee4a686d2a2"
+}

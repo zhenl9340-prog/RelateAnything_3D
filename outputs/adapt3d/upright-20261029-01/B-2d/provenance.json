@@ -1,0 +1,86 @@
+{
+  "arguments": {
+    "train": [
+      "/mnt/nfs_a/lingzhen/SSG/RelateAnything_3D/outputs/adapt3d/upright-20261029-01/manifests/0cac7580-8d6f-2d13-8c9d-d45247b5244b.json"
+    ],
+    "validation": [
+      "/mnt/nfs_a/lingzhen/SSG/RelateAnything_3D/outputs/adapt3d/upright-20261029-01/manifests/0ad2d386-79e2-2212-9b40-43d081db442a.json"
+    ],
+    "upstream": "/mnt/nfs_a/lingzhen/SSG/RelateAnything",
+    "output": "/mnt/nfs_a/lingzhen/SSG/RelateAnything_3D/outputs/adapt3d/upright-20261029-01/B-2d",
+    "steps": 160,
+    "eval_every": 40,
+    "max_seconds": 600,
+    "lr": 1e-05,
+    "geometry_lr": 0.0001,
+    "seed": 2021,
+    "mode": "2d",
+    "device": "cuda"
+  },
+  "upstream_commit": "197ac47d645f106e8beb79e49a3f62b91fcbe91f",
+  "manifest_sha256": {
+    "/mnt/nfs_a/lingzhen/SSG/RelateAnything_3D/outputs/adapt3d/upright-20261029-01/manifests/0cac7580-8d6f-2d13-8c9d-d45247b5244b.json": "a0de72e098614b01edfbc03751907e4f9ca6c00f11d3ef419ba7b3e5f6fabef3",
+    "/mnt/nfs_a/lingzhen/SSG/RelateAnything_3D/outputs/adapt3d/upright-20261029-01/manifests/0ad2d386-79e2-2212-9b40-43d081db442a.json": "3fcc09ff348c506d4733c42e5da4ab5e65bfe4a7d4b0f5d0cd3c22063333ee8b"
+  },
+  "views": [
+    {
+      "scene_id": "0cac7580-8d6f-2d13-8c9d-d45247b5244b",
+      "frame_ids": [
+        173,
+        177,
+        180,
+        181,
+        228,
+        229,
+        232,
+        237
+      ],
+      "objects_per_view": [
+        6,
+        7,
+        5,
+        5,
+        7,
+        7,
+        7,
+        6
+      ]
+    },
+    {
+      "scene_id": "0ad2d386-79e2-2212-9b40-43d081db442a",
+      "frame_ids": [
+        19,
+        20,
+        22,
+        23,
+        32,
+        33,
+        34,
+        35
+      ],
+      "objects_per_view": [
+        4,
+        5,
+        6,
+        5,
+        5,
+        6,
+        6,
+        6
+      ]
+    }
+  ],
+  "candidate_budgets": {
+    "geometry": 400,
+    "final": 128
+  },
+  "coordinate_frame": "IGGT_native",
+  "backbone_frozen": true,
+  "excluded_training_views": [],
+  "training_scope": "finite diagnostic; not a generalization benchmark",
+  "torch": "2.13.0+cu126",
+  "device": "cuda",
+  "cuda_visible_devices": "GPU-07c87e93-5525-b2a8-2d2b-c33be487707d",
+  "common_initial_state_sha256": "cde46bcb7a20af6873eb16c2e65a1b1315fbeeed8722f824c29b29150719078a",
+  "training_rng_seed": 2021
+}

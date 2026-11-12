@@ -1,0 +1,1435 @@
+{
+  "scene_id": "cf00577c-b8f0-2aa8-869e-175d8b655d12",
+  "nodes": [
+    {
+      "pred_id": 14,
+      "gt_id": 19,
+      "label": "wall",
+      "bbox3d": [
+        [
+          -0.5601703524589539,
+          -0.3453545421361923,
+          0.5694386959075928
+        ],
+        [
+          0.18036383390426636,
+          0.46504248678684235,
+          0.8980430364608765
+        ]
+      ]
+    },
+    {
+      "pred_id": 17,
+      "gt_id": 19,
+      "label": "wall",
+      "bbox3d": [
+        [
+          -0.8580912351608276,
+          -1.1716285943984985,
+          0.6939125061035156
+        ],
+        [
+          0.0006695389747619629,
+          0.046439170837402344,
+          1.412010669708252
+        ]
+      ]
+    },
+    {
+      "pred_id": 19,
+      "gt_id": 83,
+      "label": "table",
+      "bbox3d": [
+        [
+          0.20097917318344116,
+          0.1479255110025406,
+          0.46889570355415344
+        ],
+        [
+          0.6874823570251465,
+          0.5096640437841415,
+          0.8279394805431366
+        ]
+      ]
+    },
+    {
+      "pred_id": 20,
+      "gt_id": 98,
+      "label": "cabinet",
+      "bbox3d": [
+        [
+          0.4082096666097641,
+          0.33872097730636597,
+          -0.2779432535171509
+        ],
+        [
+          0.5273792892694473,
+          0.5483945608139038,
+          -0.09102165699005127
+        ]
+      ]
+    },
+    {
+      "pred_id": 23,
+      "gt_id": 1,
+      "label": "floor",
+      "bbox3d": [
+        [
+          0.5084764957427979,
+          -1.4630619287490845,
+          0.42809486389160156
+        ],
+        [
+          0.838881254196167,
+          0.2105550765991211,
+          1.4848341941833496
+        ]
+      ]
+    },
+    {
+      "pred_id": 30,
+      "gt_id": 83,
+      "label": "table",
+      "bbox3d": [
+        [
+          -0.02250659465789795,
+          -1.208519846200943,
+          0.2547328472137451
+        ],
+        [
+          0.6910907030105591,
+          0.495654433965683,
+          1.3020734786987305
+        ]
+      ]
+    },
+    {
+      "pred_id": 31,
+      "gt_id": 1,
+      "label": "floor",
+      "bbox3d": [
+        [
+          0.5207580327987671,
+          -0.6276018023490906,
+          0.4736384153366089
+        ],
+        [
+          0.7666512727737427,
+          0.4433066248893738,
+          1.0839545726776123
+        ]
+      ]
+    },
+    {
+      "pred_id": 32,
+      "gt_id": 1,
+      "label": "floor",
+      "bbox3d": [
+        [
+          0.5134629011154175,
+          -0.008462786674499512,
+          -0.1161537766456604
+        ],
+        [
+          1.0475499629974365,
+          0.837066650390625,
+          0.8095870018005371
+        ]
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "subject_id": 14,
+      "object_id": 17,
+      "predicate": "attached to",
+      "score": 0.6259353756904602,
+      "predicate_scores": {
+        "attached to": 0.6259353756904602,
+        "build in": 0.10510697960853577,
+        "connected to": 0.07237300276756287,
+        "hanging on": 0.11643635481595993,
+        "part of": 0.3858812749385834,
+        "standing on": 0.27131056785583496,
+        "supported by": 0.11418775469064713,
+        "same part": 0.18471679091453552
+      },
+      "evidence_view_ids": [
+        7,
+        10
+      ]
+    },
+    {
+      "subject_id": 19,
+      "object_id": 30,
+      "predicate": "attached to",
+      "score": 0.7711297273635864,
+      "predicate_scores": {
+        "attached to": 0.7711297273635864,
+        "build in": 0.08464960753917694,
+        "connected to": 0.20910678803920746,
+        "hanging on": 0.14354459941387177,
+        "part of": 0.6120851635932922,
+        "standing on": 0.33650726079940796,
+        "supported by": 0.2992340326309204,
+        "same part": 0.18115700781345367
+      },
+      "evidence_view_ids": [
+        7,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 30,
+      "object_id": 17,
+      "predicate": "attached to",
+      "score": 0.5573490262031555,
+      "predicate_scores": {
+        "attached to": 0.5573490262031555,
+        "build in": 0.030600177124142647,
+        "connected to": 0.0688357800245285,
+        "hanging on": 0.07839231938123703,
+        "part of": 0.2541302442550659,
+        "standing on": 0.2884451150894165,
+        "supported by": 0.1523972451686859,
+        "same part": 0.11329881846904755
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        38,
+        111,
+        115
+      ]
+    },
+    {
+      "subject_id": 30,
+      "object_id": 19,
+      "predicate": "attached to",
+      "score": 0.6109263300895691,
+      "predicate_scores": {
+        "attached to": 0.6109263300895691,
+        "build in": 0.028044410049915314,
+        "connected to": 0.036776281893253326,
+        "hanging on": 0.16676387190818787,
+        "part of": 0.41513779759407043,
+        "standing on": 0.2995600402355194,
+        "supported by": 0.2420906126499176,
+        "same part": 0.11298728734254837
+      },
+      "evidence_view_ids": [
+        7,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 31,
+      "object_id": 19,
+      "predicate": "attached to",
+      "score": 0.5195134282112122,
+      "predicate_scores": {
+        "attached to": 0.5195134282112122,
+        "build in": 0.011532106436789036,
+        "connected to": 0.0536978580057621,
+        "hanging on": 0.0600581020116806,
+        "part of": 0.3599329888820648,
+        "standing on": 0.1911034733057022,
+        "supported by": 0.046060409396886826,
+        "same part": 0.12023530900478363
+      },
+      "evidence_view_ids": [
+        7,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 31,
+      "object_id": 30,
+      "predicate": "attached to",
+      "score": 0.5785176157951355,
+      "predicate_scores": {
+        "attached to": 0.5785176157951355,
+        "build in": 0.051799673587083817,
+        "connected to": 0.16032174229621887,
+        "hanging on": 0.07356267422437668,
+        "part of": 0.3969508707523346,
+        "standing on": 0.16359096765518188,
+        "supported by": 0.07092070579528809,
+        "same part": 0.12120915204286575
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 31,
+      "object_id": 32,
+      "predicate": "standing on",
+      "score": 0.5154667496681213,
+      "predicate_scores": {
+        "attached to": 0.4935443103313446,
+        "build in": 0.02886005863547325,
+        "connected to": 0.05101248249411583,
+        "hanging on": 0.12933349609375,
+        "part of": 0.4770382046699524,
+        "standing on": 0.5154667496681213,
+        "supported by": 0.05880749598145485,
+        "same part": 0.23688939213752747
+      },
+      "evidence_view_ids": [
+        97,
+        100,
+        620,
+        623
+      ]
+    }
+  ],
+  "candidate_edges": [
+    {
+      "subject_id": 14,
+      "object_id": 17,
+      "predicate": "attached to",
+      "score": 0.6259353756904602,
+      "predicate_scores": {
+        "attached to": 0.6259353756904602,
+        "build in": 0.10510697960853577,
+        "connected to": 0.07237300276756287,
+        "hanging on": 0.11643635481595993,
+        "part of": 0.3858812749385834,
+        "standing on": 0.27131056785583496,
+        "supported by": 0.11418775469064713,
+        "same part": 0.18471679091453552
+      },
+      "evidence_view_ids": [
+        7,
+        10
+      ]
+    },
+    {
+      "subject_id": 14,
+      "object_id": 19,
+      "predicate": "attached to",
+      "score": 0.15308703482151031,
+      "predicate_scores": {
+        "attached to": 0.15308703482151031,
+        "build in": 0.0027270112186670303,
+        "connected to": 0.00573222991079092,
+        "hanging on": 0.030648181214928627,
+        "part of": 0.06655889004468918,
+        "standing on": 0.039868470281362534,
+        "supported by": 0.01759950816631317,
+        "same part": 0.015372398309409618
+      },
+      "evidence_view_ids": [
+        7,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 14,
+      "object_id": 20,
+      "predicate": "connected to",
+      "score": 0.052024610340595245,
+      "predicate_scores": {
+        "attached to": 0.026712853461503983,
+        "build in": 0.001432604156434536,
+        "connected to": 0.052024610340595245,
+        "hanging on": 0.006573996040970087,
+        "part of": 0.012343754060566425,
+        "standing on": 0.010029030963778496,
+        "supported by": 0.009999563917517662,
+        "same part": 0.0022744829766452312
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 14,
+      "object_id": 23,
+      "predicate": "attached to",
+      "score": 0.040017664432525635,
+      "predicate_scores": {
+        "attached to": 0.040017664432525635,
+        "build in": 0.0016856534639373422,
+        "connected to": 0.003804555395618081,
+        "hanging on": 0.01080629974603653,
+        "part of": 0.024490680545568466,
+        "standing on": 0.021241653710603714,
+        "supported by": 0.004430121276527643,
+        "same part": 0.012977957725524902
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 14,
+      "object_id": 30,
+      "predicate": "attached to",
+      "score": 0.48567691445350647,
+      "predicate_scores": {
+        "attached to": 0.48567691445350647,
+        "build in": 0.015716303139925003,
+        "connected to": 0.03288755938410759,
+        "hanging on": 0.12473087012767792,
+        "part of": 0.2587713599205017,
+        "standing on": 0.16743169724941254,
+        "supported by": 0.091091088950634,
+        "same part": 0.06591039896011353
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 14,
+      "object_id": 31,
+      "predicate": "attached to",
+      "score": 0.06795106083154678,
+      "predicate_scores": {
+        "attached to": 0.06795106083154678,
+        "build in": 0.0025764841120690107,
+        "connected to": 0.005661856848746538,
+        "hanging on": 0.007772364187985659,
+        "part of": 0.05035017058253288,
+        "standing on": 0.01772647351026535,
+        "supported by": 0.009310510009527206,
+        "same part": 0.01635953038930893
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 14,
+      "object_id": 32,
+      "predicate": "attached to",
+      "score": 0.13013269007205963,
+      "predicate_scores": {
+        "attached to": 0.13013269007205963,
+        "build in": 0.0034193582832813263,
+        "connected to": 0.022247442975640297,
+        "hanging on": 0.05622250214219093,
+        "part of": 0.06127193197607994,
+        "standing on": 0.09046620875597,
+        "supported by": 0.01666433736681938,
+        "same part": 0.016694139689207077
+      },
+      "evidence_view_ids": [
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 17,
+      "object_id": 14,
+      "predicate": "part of",
+      "score": 0.18888814747333527,
+      "predicate_scores": {
+        "attached to": 0.10647333413362503,
+        "build in": 0.03322259336709976,
+        "connected to": 0.0017718701856210828,
+        "hanging on": 0.004786052741110325,
+        "part of": 0.18888814747333527,
+        "standing on": 0.02711108885705471,
+        "supported by": 0.023257864639163017,
+        "same part": 0.09093791991472244
+      },
+      "evidence_view_ids": [
+        7,
+        10
+      ]
+    },
+    {
+      "subject_id": 17,
+      "object_id": 19,
+      "predicate": "part of",
+      "score": 0.0009836058598011732,
+      "predicate_scores": {
+        "attached to": 0.0005896239308640361,
+        "build in": 0.00022665598953608423,
+        "connected to": 8.30671051517129e-05,
+        "hanging on": 0.00022265443112701178,
+        "part of": 0.0009836058598011732,
+        "standing on": 0.00014612999802920967,
+        "supported by": 0.00010310063953511417,
+        "same part": 0.0003424563037697226
+      },
+      "evidence_view_ids": [
+        7
+      ]
+    },
+    {
+      "subject_id": 17,
+      "object_id": 23,
+      "predicate": "part of",
+      "score": 0.03770137205719948,
+      "predicate_scores": {
+        "attached to": 0.023288844153285027,
+        "build in": 0.0037502755876630545,
+        "connected to": 0.0016777089331299067,
+        "hanging on": 0.0036982849705964327,
+        "part of": 0.03770137205719948,
+        "standing on": 0.004430051427334547,
+        "supported by": 0.005773549899458885,
+        "same part": 0.011990905739367008
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        111
+      ]
+    },
+    {
+      "subject_id": 17,
+      "object_id": 30,
+      "predicate": "attached to",
+      "score": 0.29264941811561584,
+      "predicate_scores": {
+        "attached to": 0.29264941811561584,
+        "build in": 0.037241846323013306,
+        "connected to": 0.021889550611376762,
+        "hanging on": 0.07183331996202469,
+        "part of": 0.24216854572296143,
+        "standing on": 0.11693239212036133,
+        "supported by": 0.04810042679309845,
+        "same part": 0.03590095788240433
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        38,
+        111,
+        115
+      ]
+    },
+    {
+      "subject_id": 17,
+      "object_id": 31,
+      "predicate": "part of",
+      "score": 0.00432591000571847,
+      "predicate_scores": {
+        "attached to": 0.0030588810332119465,
+        "build in": 0.0006574380677193403,
+        "connected to": 7.914853631518781e-05,
+        "hanging on": 0.0006143422215245664,
+        "part of": 0.00432591000571847,
+        "standing on": 0.0008432049653492868,
+        "supported by": 0.00023197509290184826,
+        "same part": 0.0026065476704388857
+      },
+      "evidence_view_ids": [
+        7,
+        10
+      ]
+    },
+    {
+      "subject_id": 19,
+      "object_id": 14,
+      "predicate": "attached to",
+      "score": 0.042579103261232376,
+      "predicate_scores": {
+        "attached to": 0.042579103261232376,
+        "build in": 0.002976655261591077,
+        "connected to": 0.00566053343936801,
+        "hanging on": 0.006262446753680706,
+        "part of": 0.026849154382944107,
+        "standing on": 0.009186391718685627,
+        "supported by": 0.010089938528835773,
+        "same part": 0.008154917508363724
+      },
+      "evidence_view_ids": [
+        7,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 19,
+      "object_id": 17,
+      "predicate": "attached to",
+      "score": 0.007671096362173557,
+      "predicate_scores": {
+        "attached to": 0.007671096362173557,
+        "build in": 0.0002522646391298622,
+        "connected to": 0.00041937956120818853,
+        "hanging on": 0.0015570919495075941,
+        "part of": 0.0060801818035542965,
+        "standing on": 0.005073736421763897,
+        "supported by": 0.0005330354906618595,
+        "same part": 0.002764825476333499
+      },
+      "evidence_view_ids": [
+        7
+      ]
+    },
+    {
+      "subject_id": 19,
+      "object_id": 20,
+      "predicate": "attached to",
+      "score": 0.01050951611250639,
+      "predicate_scores": {
+        "attached to": 0.01050951611250639,
+        "build in": 0.0008692800183780491,
+        "connected to": 0.0030634256545454264,
+        "hanging on": 0.0009120182949118316,
+        "part of": 0.006043003872036934,
+        "standing on": 0.0037880102172493935,
+        "supported by": 0.0030561003368347883,
+        "same part": 0.0011262160260230303
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 19,
+      "object_id": 23,
+      "predicate": "part of",
+      "score": 0.07435353845357895,
+      "predicate_scores": {
+        "attached to": 0.07072817534208298,
+        "build in": 0.0038592531345784664,
+        "connected to": 0.004088064190000296,
+        "hanging on": 0.016659937798976898,
+        "part of": 0.07435353845357895,
+        "standing on": 0.07258231192827225,
+        "supported by": 0.011707411147654057,
+        "same part": 0.038441289216279984
+      },
+      "evidence_view_ids": [
+        7,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 19,
+      "object_id": 30,
+      "predicate": "attached to",
+      "score": 0.7711297273635864,
+      "predicate_scores": {
+        "attached to": 0.7711297273635864,
+        "build in": 0.08464960753917694,
+        "connected to": 0.20910678803920746,
+        "hanging on": 0.14354459941387177,
+        "part of": 0.6120851635932922,
+        "standing on": 0.33650726079940796,
+        "supported by": 0.2992340326309204,
+        "same part": 0.18115700781345367
+      },
+      "evidence_view_ids": [
+        7,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 19,
+      "object_id": 31,
+      "predicate": "attached to",
+      "score": 0.3289496600627899,
+      "predicate_scores": {
+        "attached to": 0.3289496600627899,
+        "build in": 0.012902132235467434,
+        "connected to": 0.03613072633743286,
+        "hanging on": 0.032138239592313766,
+        "part of": 0.25302425026893616,
+        "standing on": 0.13548940420150757,
+        "supported by": 0.09196683764457703,
+        "same part": 0.07688561826944351
+      },
+      "evidence_view_ids": [
+        7,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 19,
+      "object_id": 32,
+      "predicate": "standing on",
+      "score": 0.2887958586215973,
+      "predicate_scores": {
+        "attached to": 0.2326921820640564,
+        "build in": 0.007908926345407963,
+        "connected to": 0.016836971044540405,
+        "hanging on": 0.056574828922748566,
+        "part of": 0.24219846725463867,
+        "standing on": 0.2887958586215973,
+        "supported by": 0.040747541934251785,
+        "same part": 0.08307042717933655
+      },
+      "evidence_view_ids": [
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 20,
+      "object_id": 14,
+      "predicate": "attached to",
+      "score": 0.014698888175189495,
+      "predicate_scores": {
+        "attached to": 0.014698888175189495,
+        "build in": 0.001042588148266077,
+        "connected to": 0.009482813999056816,
+        "hanging on": 0.004538664128631353,
+        "part of": 0.010187629610300064,
+        "standing on": 0.009110554121434689,
+        "supported by": 0.0017887590220198035,
+        "same part": 0.0028609393630176783
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 20,
+      "object_id": 19,
+      "predicate": "standing on",
+      "score": 0.024674328044056892,
+      "predicate_scores": {
+        "attached to": 0.01864428073167801,
+        "build in": 0.0015566026559099555,
+        "connected to": 0.0015989793464541435,
+        "hanging on": 0.006179080344736576,
+        "part of": 0.02200438641011715,
+        "standing on": 0.024674328044056892,
+        "supported by": 0.0018026806646957994,
+        "same part": 0.007445898838341236
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 20,
+      "object_id": 23,
+      "predicate": "standing on",
+      "score": 0.046773310750722885,
+      "predicate_scores": {
+        "attached to": 0.017972808331251144,
+        "build in": 0.0011452765902504325,
+        "connected to": 0.001333911088295281,
+        "hanging on": 0.010650299489498138,
+        "part of": 0.040608000010252,
+        "standing on": 0.046773310750722885,
+        "supported by": 0.0026340042240917683,
+        "same part": 0.017977485433220863
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 20,
+      "object_id": 30,
+      "predicate": "part of",
+      "score": 0.026501990854740143,
+      "predicate_scores": {
+        "attached to": 0.012212439440190792,
+        "build in": 0.002795724431052804,
+        "connected to": 0.0021023694425821304,
+        "hanging on": 0.0027096529956907034,
+        "part of": 0.026501990854740143,
+        "standing on": 0.011305206455290318,
+        "supported by": 0.0026403050869703293,
+        "same part": 0.009039151482284069
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 20,
+      "object_id": 31,
+      "predicate": "part of",
+      "score": 0.02107236534357071,
+      "predicate_scores": {
+        "attached to": 0.016442283987998962,
+        "build in": 0.002351917792111635,
+        "connected to": 0.017564058303833008,
+        "hanging on": 0.002549719763919711,
+        "part of": 0.02107236534357071,
+        "standing on": 0.009873499162495136,
+        "supported by": 0.004226870369166136,
+        "same part": 0.006129609886556864
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 20,
+      "object_id": 32,
+      "predicate": "connected to",
+      "score": 0.4960736930370331,
+      "predicate_scores": {
+        "attached to": 0.23357416689395905,
+        "build in": 0.02725735679268837,
+        "connected to": 0.4960736930370331,
+        "hanging on": 0.033284347504377365,
+        "part of": 0.40360769629478455,
+        "standing on": 0.27815884351730347,
+        "supported by": 0.14133498072624207,
+        "same part": 0.1441463679075241
+      },
+      "evidence_view_ids": [
+        76,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 23,
+      "object_id": 14,
+      "predicate": "attached to",
+      "score": 0.01786201074719429,
+      "predicate_scores": {
+        "attached to": 0.01786201074719429,
+        "build in": 0.0011418832000344992,
+        "connected to": 0.0003755082143470645,
+        "hanging on": 0.00197551934979856,
+        "part of": 0.017771324142813683,
+        "standing on": 0.005149438977241516,
+        "supported by": 0.0013196265790611506,
+        "same part": 0.010068005882203579
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 23,
+      "object_id": 17,
+      "predicate": "attached to",
+      "score": 0.16265013813972473,
+      "predicate_scores": {
+        "attached to": 0.16265013813972473,
+        "build in": 0.00667380727827549,
+        "connected to": 0.005321904551237822,
+        "hanging on": 0.025199519470334053,
+        "part of": 0.10157263278961182,
+        "standing on": 0.0494048185646534,
+        "supported by": 0.011691444553434849,
+        "same part": 0.06730180233716965
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        111
+      ]
+    },
+    {
+      "subject_id": 23,
+      "object_id": 19,
+      "predicate": "attached to",
+      "score": 0.03809269145131111,
+      "predicate_scores": {
+        "attached to": 0.03809269145131111,
+        "build in": 0.0012062627356499434,
+        "connected to": 0.0005506638553924859,
+        "hanging on": 0.0035161913838237524,
+        "part of": 0.03534403070807457,
+        "standing on": 0.007615687791258097,
+        "supported by": 0.0017378728371113539,
+        "same part": 0.013042168691754341
+      },
+      "evidence_view_ids": [
+        7,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 23,
+      "object_id": 20,
+      "predicate": "part of",
+      "score": 0.00933717843145132,
+      "predicate_scores": {
+        "attached to": 0.007411953993141651,
+        "build in": 0.0005943099968135357,
+        "connected to": 0.00019972720474470407,
+        "hanging on": 0.001041336334310472,
+        "part of": 0.00933717843145132,
+        "standing on": 0.002010058844462037,
+        "supported by": 0.0007619354291819036,
+        "same part": 0.0028765080496668816
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 23,
+      "object_id": 30,
+      "predicate": "attached to",
+      "score": 0.20868682861328125,
+      "predicate_scores": {
+        "attached to": 0.20868682861328125,
+        "build in": 0.013268942013382912,
+        "connected to": 0.007761790882796049,
+        "hanging on": 0.01374028529971838,
+        "part of": 0.12608329951763153,
+        "standing on": 0.05053367465734482,
+        "supported by": 0.020318850874900818,
+        "same part": 0.05715696141123772
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        111,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 23,
+      "object_id": 31,
+      "predicate": "part of",
+      "score": 0.24991926550865173,
+      "predicate_scores": {
+        "attached to": 0.1316932588815689,
+        "build in": 0.00902027077972889,
+        "connected to": 0.0023469196166843176,
+        "hanging on": 0.010375547222793102,
+        "part of": 0.24991926550865173,
+        "standing on": 0.03208550065755844,
+        "supported by": 0.015333788469433784,
+        "same part": 0.08787846565246582
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 23,
+      "object_id": 32,
+      "predicate": "part of",
+      "score": 0.26530641317367554,
+      "predicate_scores": {
+        "attached to": 0.14494407176971436,
+        "build in": 0.010349469259381294,
+        "connected to": 0.004702141974121332,
+        "hanging on": 0.06879910826683044,
+        "part of": 0.26530641317367554,
+        "standing on": 0.18824991583824158,
+        "supported by": 0.021588575094938278,
+        "same part": 0.19822026789188385
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 30,
+      "object_id": 14,
+      "predicate": "attached to",
+      "score": 0.2929520308971405,
+      "predicate_scores": {
+        "attached to": 0.2929520308971405,
+        "build in": 0.011699358932673931,
+        "connected to": 0.027937831357121468,
+        "hanging on": 0.044665902853012085,
+        "part of": 0.13157063722610474,
+        "standing on": 0.08709602802991867,
+        "supported by": 0.06531094014644623,
+        "same part": 0.03901930898427963
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 30,
+      "object_id": 17,
+      "predicate": "attached to",
+      "score": 0.5573490262031555,
+      "predicate_scores": {
+        "attached to": 0.5573490262031555,
+        "build in": 0.030600177124142647,
+        "connected to": 0.0688357800245285,
+        "hanging on": 0.07839231938123703,
+        "part of": 0.2541302442550659,
+        "standing on": 0.2884451150894165,
+        "supported by": 0.1523972451686859,
+        "same part": 0.11329881846904755
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        38,
+        111,
+        115
+      ]
+    },
+    {
+      "subject_id": 30,
+      "object_id": 19,
+      "predicate": "attached to",
+      "score": 0.6109263300895691,
+      "predicate_scores": {
+        "attached to": 0.6109263300895691,
+        "build in": 0.028044410049915314,
+        "connected to": 0.036776281893253326,
+        "hanging on": 0.16676387190818787,
+        "part of": 0.41513779759407043,
+        "standing on": 0.2995600402355194,
+        "supported by": 0.2420906126499176,
+        "same part": 0.11298728734254837
+      },
+      "evidence_view_ids": [
+        7,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 30,
+      "object_id": 20,
+      "predicate": "attached to",
+      "score": 0.011402159929275513,
+      "predicate_scores": {
+        "attached to": 0.011402159929275513,
+        "build in": 0.001179197570309043,
+        "connected to": 0.009416703134775162,
+        "hanging on": 0.0009847352048382163,
+        "part of": 0.0065007335506379604,
+        "standing on": 0.003896817099303007,
+        "supported by": 0.002862026449292898,
+        "same part": 0.0012580263428390026
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 30,
+      "object_id": 23,
+      "predicate": "part of",
+      "score": 0.20759636163711548,
+      "predicate_scores": {
+        "attached to": 0.11646907776594162,
+        "build in": 0.023739978671073914,
+        "connected to": 0.01411381084471941,
+        "hanging on": 0.02252807281911373,
+        "part of": 0.20759636163711548,
+        "standing on": 0.12319419533014297,
+        "supported by": 0.0741737112402916,
+        "same part": 0.07957503944635391
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        111,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 30,
+      "object_id": 31,
+      "predicate": "attached to",
+      "score": 0.2956872284412384,
+      "predicate_scores": {
+        "attached to": 0.2956872284412384,
+        "build in": 0.02802376262843609,
+        "connected to": 0.03714992478489876,
+        "hanging on": 0.036047447472810745,
+        "part of": 0.288657009601593,
+        "standing on": 0.17569589614868164,
+        "supported by": 0.1499539315700531,
+        "same part": 0.08784552663564682
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 30,
+      "object_id": 32,
+      "predicate": "standing on",
+      "score": 0.4625564217567444,
+      "predicate_scores": {
+        "attached to": 0.31597062945365906,
+        "build in": 0.021594977006316185,
+        "connected to": 0.03328375145792961,
+        "hanging on": 0.1226595789194107,
+        "part of": 0.3144361972808838,
+        "standing on": 0.4625564217567444,
+        "supported by": 0.07347234338521957,
+        "same part": 0.12717914581298828
+      },
+      "evidence_view_ids": [
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 31,
+      "object_id": 14,
+      "predicate": "attached to",
+      "score": 0.04156452789902687,
+      "predicate_scores": {
+        "attached to": 0.04156452789902687,
+        "build in": 0.0015041285660117865,
+        "connected to": 0.005257913377135992,
+        "hanging on": 0.0028598718345165253,
+        "part of": 0.02929355390369892,
+        "standing on": 0.009084483608603477,
+        "supported by": 0.0031352369114756584,
+        "same part": 0.008927864953875542
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 31,
+      "object_id": 17,
+      "predicate": "attached to",
+      "score": 0.019331231713294983,
+      "predicate_scores": {
+        "attached to": 0.019331231713294983,
+        "build in": 0.0005305282538756728,
+        "connected to": 0.0004139495431445539,
+        "hanging on": 0.0017971196211874485,
+        "part of": 0.015763122588396072,
+        "standing on": 0.012318416498601437,
+        "supported by": 0.0005172803648747504,
+        "same part": 0.010793911293148994
+      },
+      "evidence_view_ids": [
+        7,
+        10
+      ]
+    },
+    {
+      "subject_id": 31,
+      "object_id": 19,
+      "predicate": "attached to",
+      "score": 0.5195134282112122,
+      "predicate_scores": {
+        "attached to": 0.5195134282112122,
+        "build in": 0.011532106436789036,
+        "connected to": 0.0536978580057621,
+        "hanging on": 0.0600581020116806,
+        "part of": 0.3599329888820648,
+        "standing on": 0.1911034733057022,
+        "supported by": 0.046060409396886826,
+        "same part": 0.12023530900478363
+      },
+      "evidence_view_ids": [
+        7,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 31,
+      "object_id": 20,
+      "predicate": "connected to",
+      "score": 0.04638392850756645,
+      "predicate_scores": {
+        "attached to": 0.022285576909780502,
+        "build in": 0.004576044622808695,
+        "connected to": 0.04638392850756645,
+        "hanging on": 0.0027205205988138914,
+        "part of": 0.015282899141311646,
+        "standing on": 0.005309668369591236,
+        "supported by": 0.003579128999263048,
+        "same part": 0.0023498523514717817
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 31,
+      "object_id": 23,
+      "predicate": "attached to",
+      "score": 0.40450236201286316,
+      "predicate_scores": {
+        "attached to": 0.40450236201286316,
+        "build in": 0.02838207595050335,
+        "connected to": 0.049956418573856354,
+        "hanging on": 0.06557044386863708,
+        "part of": 0.32358986139297485,
+        "standing on": 0.32711392641067505,
+        "supported by": 0.03303787484765053,
+        "same part": 0.23535661399364471
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 31,
+      "object_id": 30,
+      "predicate": "attached to",
+      "score": 0.5785176157951355,
+      "predicate_scores": {
+        "attached to": 0.5785176157951355,
+        "build in": 0.051799673587083817,
+        "connected to": 0.16032174229621887,
+        "hanging on": 0.07356267422437668,
+        "part of": 0.3969508707523346,
+        "standing on": 0.16359096765518188,
+        "supported by": 0.07092070579528809,
+        "same part": 0.12120915204286575
+      },
+      "evidence_view_ids": [
+        7,
+        10,
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 31,
+      "object_id": 32,
+      "predicate": "standing on",
+      "score": 0.5154667496681213,
+      "predicate_scores": {
+        "attached to": 0.4935443103313446,
+        "build in": 0.02886005863547325,
+        "connected to": 0.05101248249411583,
+        "hanging on": 0.12933349609375,
+        "part of": 0.4770382046699524,
+        "standing on": 0.5154667496681213,
+        "supported by": 0.05880749598145485,
+        "same part": 0.23688939213752747
+      },
+      "evidence_view_ids": [
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 32,
+      "object_id": 14,
+      "predicate": "attached to",
+      "score": 0.01524442620575428,
+      "predicate_scores": {
+        "attached to": 0.01524442620575428,
+        "build in": 0.0017442685784772038,
+        "connected to": 0.0029965974390506744,
+        "hanging on": 0.002030211966484785,
+        "part of": 0.012591006234288216,
+        "standing on": 0.003028452629223466,
+        "supported by": 0.0025552755687385798,
+        "same part": 0.004226390738040209
+      },
+      "evidence_view_ids": [
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 32,
+      "object_id": 19,
+      "predicate": "attached to",
+      "score": 0.14948931336402893,
+      "predicate_scores": {
+        "attached to": 0.14948931336402893,
+        "build in": 0.0104304738342762,
+        "connected to": 0.007282593287527561,
+        "hanging on": 0.012204515747725964,
+        "part of": 0.1405591070652008,
+        "standing on": 0.0472891703248024,
+        "supported by": 0.024474063888192177,
+        "same part": 0.05391886457800865
+      },
+      "evidence_view_ids": [
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 32,
+      "object_id": 20,
+      "predicate": "connected to",
+      "score": 0.21015504002571106,
+      "predicate_scores": {
+        "attached to": 0.16350698471069336,
+        "build in": 0.017773862928152084,
+        "connected to": 0.21015504002571106,
+        "hanging on": 0.005509762559086084,
+        "part of": 0.058535411953926086,
+        "standing on": 0.02036144770681858,
+        "supported by": 0.07688364386558533,
+        "same part": 0.012304280884563923
+      },
+      "evidence_view_ids": [
+        76,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 32,
+      "object_id": 23,
+      "predicate": "part of",
+      "score": 0.44916537404060364,
+      "predicate_scores": {
+        "attached to": 0.22519883513450623,
+        "build in": 0.07986028492450714,
+        "connected to": 0.01387636549770832,
+        "hanging on": 0.0476013720035553,
+        "part of": 0.44916537404060364,
+        "standing on": 0.07068222761154175,
+        "supported by": 0.08817189186811447,
+        "same part": 0.23105955123901367
+      },
+      "evidence_view_ids": [
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 32,
+      "object_id": 30,
+      "predicate": "part of",
+      "score": 0.2124815434217453,
+      "predicate_scores": {
+        "attached to": 0.17576836049556732,
+        "build in": 0.026784854009747505,
+        "connected to": 0.01209521759301424,
+        "hanging on": 0.008331526070833206,
+        "part of": 0.2124815434217453,
+        "standing on": 0.04734788462519646,
+        "supported by": 0.04699035361409187,
+        "same part": 0.06325329095125198
+      },
+      "evidence_view_ids": [
+        97,
+        100,
+        620,
+        623
+      ]
+    },
+    {
+      "subject_id": 32,
+      "object_id": 31,
+      "predicate": "part of",
+      "score": 0.2448483407497406,
+      "predicate_scores": {
+        "attached to": 0.13461360335350037,
+        "build in": 0.013624141924083233,
+        "connected to": 0.006493167951703072,
+        "hanging on": 0.004400643520057201,
+        "part of": 0.2448483407497406,
+        "standing on": 0.041325848549604416,
+        "supported by": 0.03508566692471504,
+        "same part": 0.09617564082145691
+      },
+      "evidence_view_ids": [
+        97,
+        100,
+        620,
+        623
+      ]
+    }
+  ],
+  "node_label_source": "GT supervision metadata, not object predictions",
+  "coordinate_frame": "IGGT_native",
+  "score_semantics": "uncalibrated RA sigmoid score",
+  "scope": "inherited supervised predicted-instance graph",
+  "uncovered_positive_pairs": [
+    [
+      17,
+      32
+    ]
+  ]
+}

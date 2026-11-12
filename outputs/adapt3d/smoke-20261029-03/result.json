@@ -1,0 +1,90 @@
+{
+  "completed": true,
+  "steps": 160,
+  "requested_steps": 160,
+  "budget_exhausted": false,
+  "last_loss": 1.2612643241882324,
+  "reload_verified": true,
+  "first_gradients": {
+    "vocab_head.gate_mlp.2.weight": 0.08791230618953705,
+    "geometry3d_adapter.eta": 0.012505375780165195,
+    "geometry3d_adapter.encoder.0.weight": 0.0004893624573014677,
+    "geometry3d_adapter.encoder.0.bias": 0.0002876627549994737,
+    "geometry3d_adapter.encoder.2.weight": 0.0021188128739595413,
+    "geometry3d_adapter.encoder.2.bias": 0.0009584788931533694,
+    "geometry3d_adapter.encoder.3.weight": 8.609150972915813e-05,
+    "geometry3d_adapter.encoder.3.bias": 0.00010045714589068666
+  },
+  "seconds": 66.02000572299585,
+  "peak_cuda_memory_mib": 823.83251953125,
+  "metrics": {
+    "0cac7580-8d6f-2d13-8c9d-d45247b5244b": {
+      "n_nodes": 8,
+      "n_source_positive_edges": 33,
+      "n_selected_pairs": 56,
+      "candidate_positive_recall": 1.0,
+      "positive_R_at_1": 1.0,
+      "semantic_R_at_1": 1.0,
+      "positive_mR_at_1": 1.0,
+      "unique_GT_semantic_any_fragment_recall": 0.05,
+      "n_full_GT_semantic_facts": 40,
+      "thresholded_precision": 0.75,
+      "thresholded_recall": 1.0,
+      "threshold": 0.5,
+      "threshold_is_calibrated": false,
+      "per_predicate": {
+        "standing on": {
+          "gt": 15,
+          "hit": 15,
+          "recall": 1.0
+        },
+        "same part": {
+          "gt": 18,
+          "hit": 18,
+          "recall": 1.0
+        }
+      },
+      "n_coview_pairs": 56,
+      "split": "train"
+    },
+    "0ad2d386-79e2-2212-9b40-43d081db442a": {
+      "n_nodes": 7,
+      "n_source_positive_edges": 10,
+      "n_selected_pairs": 40,
+      "candidate_positive_recall": 1.0,
+      "positive_R_at_1": 0.3,
+      "semantic_R_at_1": 0.25,
+      "positive_mR_at_1": 0.375,
+      "unique_GT_semantic_any_fragment_recall": 0.07692307692307693,
+      "n_full_GT_semantic_facts": 13,
+      "thresholded_precision": 0.21428571428571427,
+      "thresholded_recall": 0.3,
+      "threshold": 0.5,
+      "threshold_is_calibrated": false,
+      "per_predicate": {
+        "attached to": {
+          "gt": 5,
+          "hit": 0,
+          "recall": 0.0
+        },
+        "standing on": {
+          "gt": 2,
+          "hit": 2,
+          "recall": 1.0
+        },
+        "supported by": {
+          "gt": 1,
+          "hit": 0,
+          "recall": 0.0
+        },
+        "same part": {
+          "gt": 2,
+          "hit": 1,
+          "recall": 0.5
+        }
+      },
+      "n_coview_pairs": 40,
+      "split": "validation"
+    }
+  }
+}

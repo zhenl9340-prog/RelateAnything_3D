@@ -1,0 +1,284 @@
+{
+  "scene_id": "6bde609b-9162-246f-8f90-c3d2444a5ab8",
+  "split": "train",
+  "source_prediction": "/workspace/outputs/compact_views_20260929/scenes/6bde609b-9162-246f-8f90-c3d2444a5ab8/prediction",
+  "frame_ids": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    21,
+    22,
+    23
+  ],
+  "classes": [
+    "wall",
+    "floor",
+    "cabinet",
+    "bed",
+    "chair",
+    "sofa",
+    "table",
+    "door",
+    "window",
+    "bookshelf",
+    "picture",
+    "counter",
+    "desk",
+    "curtain",
+    "refridgerator",
+    "shower curtain",
+    "toilet",
+    "sink",
+    "bathtub",
+    "otherfurniture"
+  ],
+  "predicates": [
+    "attached to",
+    "build in",
+    "connected to",
+    "hanging on",
+    "part of",
+    "standing on",
+    "supported by",
+    "same part"
+  ],
+  "nodes": [
+    {
+      "pred_id": 2,
+      "gt_id": 6,
+      "label": "chair",
+      "bbox3d": [
+        [
+          -0.42067939043045044,
+          -0.015935540199279785,
+          0.6382464170455933
+        ],
+        [
+          0.19222509860992432,
+          0.825908362865448,
+          0.961389422416687
+        ]
+      ]
+    },
+    {
+      "pred_id": 4,
+      "gt_id": 1,
+      "label": "floor",
+      "bbox3d": [
+        [
+          -0.5942915380001068,
+          -0.5346596240997314,
+          0.23289793729782104
+        ],
+        [
+          0.7920466959476471,
+          1.024061679840088,
+          1.7805898785591125
+        ]
+      ]
+    }
+  ],
+  "relationships": [
+    [
+      2,
+      4,
+      "standing on"
+    ]
+  ],
+  "view_boxes": {
+    "0": [
+      {
+        "pred_id": 2,
+        "box": [
+          34,
+          161,
+          359,
+          336
+        ]
+      },
+      {
+        "pred_id": 4,
+        "box": [
+          92,
+          0,
+          504,
+          336
+        ]
+      }
+    ],
+    "1": [
+      {
+        "pred_id": 2,
+        "box": [
+          36,
+          176,
+          358,
+          336
+        ]
+      },
+      {
+        "pred_id": 4,
+        "box": [
+          84,
+          0,
+          504,
+          336
+        ]
+      }
+    ],
+    "2": [
+      {
+        "pred_id": 2,
+        "box": [
+          46,
+          186,
+          372,
+          336
+        ]
+      },
+      {
+        "pred_id": 4,
+        "box": [
+          78,
+          0,
+          504,
+          336
+        ]
+      }
+    ],
+    "3": [
+      {
+        "pred_id": 2,
+        "box": [
+          48,
+          211,
+          388,
+          336
+        ]
+      },
+      {
+        "pred_id": 4,
+        "box": [
+          103,
+          0,
+          504,
+          336
+        ]
+      }
+    ],
+    "4": [
+      {
+        "pred_id": 2,
+        "box": [
+          50,
+          235,
+          397,
+          336
+        ]
+      },
+      {
+        "pred_id": 4,
+        "box": [
+          114,
+          0,
+          504,
+          336
+        ]
+      }
+    ],
+    "5": [
+      {
+        "pred_id": 2,
+        "box": [
+          28,
+          0,
+          337,
+          136
+        ]
+      },
+      {
+        "pred_id": 4,
+        "box": [
+          34,
+          0,
+          504,
+          336
+        ]
+      }
+    ],
+    "6": [
+      {
+        "pred_id": 2,
+        "box": [
+          30,
+          0,
+          363,
+          148
+        ]
+      },
+      {
+        "pred_id": 4,
+        "box": [
+          55,
+          0,
+          504,
+          336
+        ]
+      }
+    ],
+    "7": [
+      {
+        "pred_id": 2,
+        "box": [
+          0,
+          0,
+          375,
+          177
+        ]
+      },
+      {
+        "pred_id": 4,
+        "box": [
+          88,
+          0,
+          504,
+          336
+        ]
+      }
+    ]
+  },
+  "gt_relationships": [
+    [
+      2,
+      1,
+      "attached to"
+    ],
+    [
+      3,
+      2,
+      "attached to"
+    ],
+    [
+      4,
+      2,
+      "hanging on"
+    ],
+    [
+      6,
+      1,
+      "standing on"
+    ],
+    [
+      7,
+      1,
+      "standing on"
+    ]
+  ],
+  "coordinate_frame": "IGGT_native",
+  "geometry_alignment": "none",
+  "input_scope": "inherited_GT_filtered_predicted_instance_subgraph",
+  "GT_assisted_selection": true,
+  "source_manifest_sha256": "1dee38db9202a5a847040ca299899dd6aa6e1a471ee14b42b83636bacc9a43b9"
+}

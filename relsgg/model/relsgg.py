@@ -119,6 +119,14 @@ class RelSGG(nn.Module):
     def reparameterize(self) -> None:
         self.vocab_head.reparameterize()
 
+    def enable_geometry3d(self, eta: float = 0.01) -> None:
+        """Explicitly install the optional residual after loading original weights."""
+        from .geometry3d import Geometry3DAdapter
+        if hasattr(self, "geometry3d_adapter"):
+            raise RuntimeError("3D geometry is already enabled")
+        self.geometry3d_adapter = Geometry3DAdapter(self.config.d_model, eta).to(
+            next(self.parameters()))
+
     def set_score_contract(self, contract: ScoreContract) -> None:
         self.score_contract = contract
 
@@ -224,7 +232,9 @@ class RelSGG(nn.Module):
                 targets: Optional[List[dict]] = None,
                 cov: Optional[torch.Tensor] = None,
                 fill: Optional[torch.Tensor] = None,
-                precomputed_features: Optional[torch.Tensor] = None) -> Dict:
+                precomputed_features: Optional[torch.Tensor] = None,
+                boxes3d: Optional[torch.Tensor] = None,
+                scene_scale: Optional[torch.Tensor] = None) -> Dict:
         """
         Args:
             images:     ``[B, 3, H, W]`` float in [0, 1] (normalised here).
@@ -307,6 +317,14 @@ class RelSGG(nn.Module):
             region_k = (f[B_idx, sub_idx], f[B_idx, obj_idx],
                         r_iou[B_idx, sub_idx, obj_idx], r_contact[B_idx, sub_idx, obj_idx])
         geo_feat = self.geo_encoder(sub_boxes_k, obj_boxes_k, region_k)          # [B,K,d]
+        if boxes3d is not None:
+            from .geometry3d import pair_geometry3d
+            if not hasattr(self, "geometry3d_adapter"):
+                raise RuntimeError("Call enable_geometry3d before passing boxes3d")
+            if boxes3d.shape != (B, max_N, 2, 3) or scene_scale is None:
+                raise ValueError("Expected boxes3d [B,N,2,3] and a fixed scene_scale")
+            g3d = pair_geometry3d(boxes3d[B_idx, sub_idx], boxes3d[B_idx, obj_idx], scene_scale)
+            geo_feat = geo_feat + self.geometry3d_adapter(g3d)
 
         pair_xyxy = _cxcywh_to_xyxy(torch.stack([sub_boxes_k, obj_boxes_k], 0))
         sub_xyxy, obj_xyxy = pair_xyxy[0], pair_xyxy[1]

@@ -1,0 +1,260 @@
+{
+  "scene_id": "56d957ed-0184-2301-8f4f-616c3b537e45",
+  "split": "train",
+  "source_prediction": "/workspace/outputs/compact_views_20260929/scenes/56d957ed-0184-2301-8f4f-616c3b537e45/prediction",
+  "frame_ids": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "classes": [
+    "wall",
+    "floor",
+    "cabinet",
+    "bed",
+    "chair",
+    "sofa",
+    "table",
+    "door",
+    "window",
+    "bookshelf",
+    "picture",
+    "counter",
+    "desk",
+    "curtain",
+    "refridgerator",
+    "shower curtain",
+    "toilet",
+    "sink",
+    "bathtub",
+    "otherfurniture"
+  ],
+  "predicates": [
+    "attached to",
+    "build in",
+    "connected to",
+    "hanging on",
+    "part of",
+    "standing on",
+    "supported by",
+    "same part"
+  ],
+  "nodes": [
+    {
+      "pred_id": 1,
+      "gt_id": 1,
+      "label": "floor",
+      "bbox3d": [
+        [
+          -0.22980371862649918,
+          0.00772973895072937,
+          0.8645054399967194
+        ],
+        [
+          0.17091264575719833,
+          0.2978220283985138,
+          1.1865435540676117
+        ]
+      ]
+    },
+    {
+      "pred_id": 2,
+      "gt_id": 2,
+      "label": "sofa",
+      "bbox3d": [
+        [
+          -0.5773055553436279,
+          -0.5018474459648132,
+          0.6064687669277191
+        ],
+        [
+          0.1354590654373169,
+          0.01236814260482788,
+          1.0935584604740143
+        ]
+      ]
+    },
+    {
+      "pred_id": 3,
+      "gt_id": 2,
+      "label": "sofa",
+      "bbox3d": [
+        [
+          0.07557128369808197,
+          -0.19759170711040497,
+          0.568732500076294
+        ],
+        [
+          0.16740450263023376,
+          -0.14045129716396332,
+          0.6532434225082397
+        ]
+      ]
+    }
+  ],
+  "relationships": [
+    [
+      2,
+      1,
+      "standing on"
+    ],
+    [
+      3,
+      1,
+      "standing on"
+    ],
+    [
+      2,
+      3,
+      "same part"
+    ],
+    [
+      3,
+      2,
+      "same part"
+    ]
+  ],
+  "view_boxes": {
+    "0": [
+      {
+        "pred_id": 1,
+        "box": [
+          233,
+          201,
+          282,
+          250
+        ]
+      },
+      {
+        "pred_id": 2,
+        "box": [
+          43,
+          0,
+          343,
+          172
+        ]
+      },
+      {
+        "pred_id": 3,
+        "box": [
+          308,
+          10,
+          378,
+          67
+        ]
+      }
+    ],
+    "1": [
+      {
+        "pred_id": 2,
+        "box": [
+          67,
+          0,
+          369,
+          160
+        ]
+      }
+    ],
+    "2": [
+      {
+        "pred_id": 2,
+        "box": [
+          110,
+          0,
+          381,
+          150
+        ]
+      }
+    ],
+    "3": [
+      {
+        "pred_id": 2,
+        "box": [
+          105,
+          0,
+          405,
+          159
+        ]
+      }
+    ],
+    "4": [
+      {
+        "pred_id": 2,
+        "box": [
+          78,
+          0,
+          446,
+          164
+        ]
+      }
+    ],
+    "5": [
+      {
+        "pred_id": 1,
+        "box": [
+          259,
+          182,
+          504,
+          312
+        ]
+      },
+      {
+        "pred_id": 2,
+        "box": [
+          106,
+          0,
+          462,
+          165
+        ]
+      }
+    ],
+    "6": [
+      {
+        "pred_id": 1,
+        "box": [
+          306,
+          172,
+          504,
+          239
+        ]
+      },
+      {
+        "pred_id": 2,
+        "box": [
+          70,
+          0,
+          443,
+          175
+        ]
+      }
+    ],
+    "7": [
+      {
+        "pred_id": 2,
+        "box": [
+          96,
+          0,
+          414,
+          175
+        ]
+      }
+    ]
+  },
+  "gt_relationships": [
+    [
+      2,
+      1,
+      "standing on"
+    ]
+  ],
+  "coordinate_frame": "IGGT_native",
+  "geometry_alignment": "none",
+  "input_scope": "inherited_GT_filtered_predicted_instance_subgraph",
+  "GT_assisted_selection": true,
+  "source_manifest_sha256": "e569a20f21410e141198eb897fcd0f7a96d2a88685cd69064ab583bf58cbeef6"
+}

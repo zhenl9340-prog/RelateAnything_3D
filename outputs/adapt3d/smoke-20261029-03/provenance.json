@@ -1,0 +1,84 @@
+{
+  "arguments": {
+    "train": [
+      "/mnt/nfs_a/lingzhen/SSG/RelateAnything_3D/data/adapt3d/smoke/0cac7580-8d6f-2d13-8c9d-d45247b5244b.json"
+    ],
+    "validation": [
+      "/mnt/nfs_a/lingzhen/SSG/RelateAnything_3D/data/adapt3d/smoke/0ad2d386-79e2-2212-9b40-43d081db442a.json"
+    ],
+    "upstream": "/mnt/nfs_a/lingzhen/SSG/RelateAnything",
+    "output": "/mnt/nfs_a/lingzhen/SSG/RelateAnything_3D/outputs/adapt3d/smoke-20261029-03",
+    "steps": 160,
+    "eval_every": 40,
+    "max_seconds": 600,
+    "lr": 1e-05,
+    "geometry_lr": 0.0001,
+    "seed": 2021,
+    "mode": "3d",
+    "device": "cuda"
+  },
+  "upstream_commit": "197ac47d645f106e8beb79e49a3f62b91fcbe91f",
+  "manifest_sha256": {
+    "/mnt/nfs_a/lingzhen/SSG/RelateAnything_3D/data/adapt3d/smoke/0cac7580-8d6f-2d13-8c9d-d45247b5244b.json": "7d846b6b6c129b96ec5ca0bc1eb3f872f744b7ccf8833db9b68d187e3a98e3b7",
+    "/mnt/nfs_a/lingzhen/SSG/RelateAnything_3D/data/adapt3d/smoke/0ad2d386-79e2-2212-9b40-43d081db442a.json": "2f674b71c5fc2ab88cca1982e56219e6556ee9d54c79579218e4209338ee7395"
+  },
+  "views": [
+    {
+      "scene_id": "0cac7580-8d6f-2d13-8c9d-d45247b5244b",
+      "frame_ids": [
+        173,
+        177,
+        180,
+        181,
+        228,
+        229,
+        232,
+        237
+      ],
+      "objects_per_view": [
+        6,
+        7,
+        5,
+        5,
+        7,
+        7,
+        7,
+        6
+      ]
+    },
+    {
+      "scene_id": "0ad2d386-79e2-2212-9b40-43d081db442a",
+      "frame_ids": [
+        19,
+        20,
+        22,
+        23,
+        32,
+        33,
+        34,
+        35
+      ],
+      "objects_per_view": [
+        4,
+        5,
+        6,
+        5,
+        5,
+        6,
+        6,
+        6
+      ]
+    }
+  ],
+  "candidate_budgets": {
+    "geometry": 400,
+    "final": 128
+  },
+  "coordinate_frame": "IGGT_native",
+  "backbone_frozen": true,
+  "excluded_training_views": [],
+  "training_scope": "finite diagnostic; not a generalization benchmark",
+  "torch": "2.13.0+cu126",
+  "device": "cuda",
+  "cuda_visible_devices": "GPU-475eecab-8fc1-98ca-212d-1e2746c5a347"
+}

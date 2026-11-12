@@ -1,0 +1,575 @@
+{
+  "scene_id": "48699c02-d4a2-2f10-81c3-552d06ffcbb8",
+  "split": "train",
+  "source_prediction": "/workspace/outputs/compact_views_20260929/scenes/48699c02-d4a2-2f10-81c3-552d06ffcbb8/prediction",
+  "frame_ids": [
+    2,
+    6,
+    9,
+    24,
+    68,
+    71,
+    72,
+    153
+  ],
+  "classes": [
+    "wall",
+    "floor",
+    "cabinet",
+    "bed",
+    "chair",
+    "sofa",
+    "table",
+    "door",
+    "window",
+    "bookshelf",
+    "picture",
+    "counter",
+    "desk",
+    "curtain",
+    "refridgerator",
+    "shower curtain",
+    "toilet",
+    "sink",
+    "bathtub",
+    "otherfurniture"
+  ],
+  "predicates": [
+    "attached to",
+    "build in",
+    "connected to",
+    "hanging on",
+    "part of",
+    "standing on",
+    "supported by",
+    "same part"
+  ],
+  "nodes": [
+    {
+      "pred_id": 1,
+      "gt_id": 1,
+      "label": "floor",
+      "bbox3d": [
+        [
+          0.6634748876094818,
+          -0.07850265502929688,
+          -0.31023499369621277
+        ],
+        [
+          0.7499286234378815,
+          1.2534948587417603,
+          0.3547174632549286
+        ]
+      ]
+    },
+    {
+      "pred_id": 5,
+      "gt_id": 19,
+      "label": "bed",
+      "bbox3d": [
+        [
+          0.32278309762477875,
+          -0.21283307671546936,
+          -0.12285864353179932
+        ],
+        [
+          0.5355684906244278,
+          0.8756073415279388,
+          0.9400012493133545
+        ]
+      ]
+    },
+    {
+      "pred_id": 7,
+      "gt_id": 4,
+      "label": "curtain",
+      "bbox3d": [
+        [
+          -0.5174044072628021,
+          0.9111136794090271,
+          0.3031773567199707
+        ],
+        [
+          0.6684545576572418,
+          1.4177432656288147,
+          0.9047743082046509
+        ]
+      ]
+    },
+    {
+      "pred_id": 10,
+      "gt_id": 3,
+      "label": "wall",
+      "bbox3d": [
+        [
+          -0.5762990713119507,
+          0.45518624782562256,
+          0.26226937770843506
+        ],
+        [
+          -0.48197078704833984,
+          1.2269287109375,
+          1.1113739013671875
+        ]
+      ]
+    },
+    {
+      "pred_id": 11,
+      "gt_id": 3,
+      "label": "wall",
+      "bbox3d": [
+        [
+          -0.5997028350830078,
+          -0.28591465950012207,
+          0.7176052629947662
+        ],
+        [
+          0.5427261590957642,
+          0.975523829460144,
+          1.2276979386806488
+        ]
+      ]
+    }
+  ],
+  "relationships": [
+    [
+      10,
+      1,
+      "attached to"
+    ],
+    [
+      11,
+      1,
+      "attached to"
+    ],
+    [
+      7,
+      10,
+      "hanging on"
+    ],
+    [
+      7,
+      11,
+      "hanging on"
+    ],
+    [
+      5,
+      1,
+      "standing on"
+    ],
+    [
+      10,
+      11,
+      "same part"
+    ],
+    [
+      11,
+      10,
+      "same part"
+    ]
+  ],
+  "view_boxes": {
+    "0": [
+      {
+        "pred_id": 5,
+        "box": [
+          413,
+          24,
+          504,
+          336
+        ]
+      },
+      {
+        "pred_id": 11,
+        "box": [
+          0,
+          0,
+          299,
+          336
+        ]
+      }
+    ],
+    "1": [
+      {
+        "pred_id": 5,
+        "box": [
+          452,
+          0,
+          504,
+          331
+        ]
+      },
+      {
+        "pred_id": 7,
+        "box": [
+          72,
+          139,
+          479,
+          336
+        ]
+      },
+      {
+        "pred_id": 10,
+        "box": [
+          47,
+          125,
+          106,
+          336
+        ]
+      },
+      {
+        "pred_id": 11,
+        "box": [
+          77,
+          0,
+          461,
+          163
+        ]
+      }
+    ],
+    "2": [
+      {
+        "pred_id": 5,
+        "box": [
+          402,
+          0,
+          504,
+          336
+        ]
+      },
+      {
+        "pred_id": 7,
+        "box": [
+          61,
+          326,
+          347,
+          336
+        ]
+      },
+      {
+        "pred_id": 10,
+        "box": [
+          64,
+          130,
+          75,
+          198
+        ]
+      },
+      {
+        "pred_id": 11,
+        "box": [
+          17,
+          0,
+          436,
+          336
+        ]
+      }
+    ],
+    "3": [
+      {
+        "pred_id": 5,
+        "box": [
+          331,
+          0,
+          504,
+          336
+        ]
+      },
+      {
+        "pred_id": 11,
+        "box": [
+          0,
+          0,
+          347,
+          336
+        ]
+      }
+    ],
+    "4": [
+      {
+        "pred_id": 1,
+        "box": [
+          202,
+          0,
+          504,
+          336
+        ]
+      },
+      {
+        "pred_id": 5,
+        "box": [
+          0,
+          0,
+          273,
+          336
+        ]
+      }
+    ],
+    "5": [
+      {
+        "pred_id": 1,
+        "box": [
+          244,
+          12,
+          504,
+          336
+        ]
+      },
+      {
+        "pred_id": 5,
+        "box": [
+          155,
+          0,
+          447,
+          294
+        ]
+      },
+      {
+        "pred_id": 7,
+        "box": [
+          0,
+          150,
+          245,
+          336
+        ]
+      },
+      {
+        "pred_id": 11,
+        "box": [
+          0,
+          0,
+          166,
+          150
+        ]
+      }
+    ],
+    "6": [
+      {
+        "pred_id": 1,
+        "box": [
+          303,
+          195,
+          504,
+          336
+        ]
+      },
+      {
+        "pred_id": 5,
+        "box": [
+          216,
+          0,
+          504,
+          305
+        ]
+      },
+      {
+        "pred_id": 7,
+        "box": [
+          0,
+          160,
+          299,
+          336
+        ]
+      },
+      {
+        "pred_id": 11,
+        "box": [
+          0,
+          0,
+          230,
+          163
+        ]
+      }
+    ],
+    "7": [
+      {
+        "pred_id": 5,
+        "box": [
+          424,
+          0,
+          504,
+          336
+        ]
+      },
+      {
+        "pred_id": 7,
+        "box": [
+          96,
+          132,
+          432,
+          336
+        ]
+      },
+      {
+        "pred_id": 10,
+        "box": [
+          75,
+          17,
+          106,
+          336
+        ]
+      },
+      {
+        "pred_id": 11,
+        "box": [
+          73,
+          0,
+          423,
+          152
+        ]
+      }
+    ]
+  },
+  "gt_relationships": [
+    [
+      2,
+      1,
+      "attached to"
+    ],
+    [
+      3,
+      1,
+      "attached to"
+    ],
+    [
+      4,
+      3,
+      "hanging on"
+    ],
+    [
+      5,
+      3,
+      "attached to"
+    ],
+    [
+      6,
+      1,
+      "attached to"
+    ],
+    [
+      7,
+      6,
+      "hanging on"
+    ],
+    [
+      8,
+      6,
+      "attached to"
+    ],
+    [
+      9,
+      6,
+      "attached to"
+    ],
+    [
+      10,
+      6,
+      "attached to"
+    ],
+    [
+      12,
+      13,
+      "attached to"
+    ],
+    [
+      13,
+      1,
+      "attached to"
+    ],
+    [
+      14,
+      1,
+      "attached to"
+    ],
+    [
+      15,
+      1,
+      "attached to"
+    ],
+    [
+      17,
+      15,
+      "attached to"
+    ],
+    [
+      18,
+      2,
+      "attached to"
+    ],
+    [
+      18,
+      3,
+      "attached to"
+    ],
+    [
+      18,
+      6,
+      "attached to"
+    ],
+    [
+      18,
+      13,
+      "attached to"
+    ],
+    [
+      18,
+      14,
+      "attached to"
+    ],
+    [
+      19,
+      1,
+      "standing on"
+    ],
+    [
+      20,
+      1,
+      "standing on"
+    ],
+    [
+      23,
+      2,
+      "hanging on"
+    ],
+    [
+      24,
+      2,
+      "hanging on"
+    ],
+    [
+      29,
+      20,
+      "supported by"
+    ],
+    [
+      33,
+      1,
+      "standing on"
+    ],
+    [
+      34,
+      6,
+      "hanging on"
+    ],
+    [
+      35,
+      8,
+      "supported by"
+    ],
+    [
+      40,
+      9,
+      "supported by"
+    ],
+    [
+      36,
+      10,
+      "supported by"
+    ]
+  ],
+  "coordinate_frame": "IGGT_native",
+  "geometry_alignment": "none",
+  "input_scope": "inherited_GT_filtered_predicted_instance_subgraph",
+  "GT_assisted_selection": true,
+  "source_manifest_sha256": "edcf69f20f81fa9ef4388a394c807569a4f6f8608e1d00e1ef0a8448bcd9ccf4"
+}

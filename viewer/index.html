@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RelateAnything · 固定朝向三版本对照</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="provenance.css"></head>
+<body>
+<header class="topbar"><div class="brand"><span class="brand-icon">R<span>3</span></span><b>RelateAnything</b><span class="divider"></span><span>实验观察台 · 固定朝向</span></div><div class="local"><a href="../legacy.html">历史：未转正对比</a><a href="../orientation/">朝向诊断</a></div></header>
+<main>
+  <div class="intro"><div><div class="eyebrow">RGB → 3D SCENE GRAPH / EXPERIMENT 01</div><h1>三个版本的场景图对照</h1><p>相同输入与实例，查看二维微调和三维几何带来的预测变化。</p></div><div class="protocol-chip">20 个物体类 <span>／</span> 8 种关系</div></div>
+  <div id="error" role="alert" hidden></div>
+  <section class="toolbar"><label>当前场景 <select id="sceneSelect" aria-label="选择场景"></select></label><span id="sceneMeta"></span><span class="verified" id="verified">正在读取实验记录…</span></section>
+  <div class="notice" id="experimentScope"><span>实验范围</span> 3RScan 顺时针转正 90°；MetaCam 原方向。B/C 在同一个公开训练场景重训 160 步，另 1 个公开场景与 4 个实机场景仅评估。主指标排除 same part，候选词表仍保持 8 词。节点类别来自已有标注。</div>
+  <section class="input-sources" id="inputSources" aria-label="输入框和标注来源"></section>
+  <section class="model-grid" id="modelCards" aria-label="三个版本的指标"></section>
+  <section class="media-grid">
+    <article class="panel cloud-panel"><div class="panel-head"><div><h2>IGGT 三维场景</h2><p>三列共用这份重建；切换关系预测层</p></div><select id="layerSelect" aria-label="三维关系图层"><option value="A">A · 发布权重</option><option value="B">B · 二维微调</option><option value="C" selected>C · 三维适配</option><option value="GT">参考标注关系</option></select></div>
+      <div class="cloud-wrap"><canvas id="cloud" tabindex="0" aria-label="三维点云。鼠标拖动旋转、滚轮缩放；方向键旋转，加减键缩放。"></canvas><div class="cloud-hint">拖动旋转 · 滚轮缩放<br><span>IGGT 原生坐标，没有重力对齐</span></div><button id="resetCamera" class="ghost">重置视角</button><div id="cloudStatus"></div></div>
+      <div class="view-controls"><label><input type="checkbox" id="rgbCloud"> RGB 颜色</label><label><input type="checkbox" id="showBoxes"> 实例包围盒</label><label><input type="checkbox" id="showLabels" checked> 实例编号</label><span id="pointCount"></span></div>
+    </article>
+    <article class="panel image-panel"><div class="panel-head"><div><h2>输入帧与实例</h2><p id="frameTitle">沿用 RGB2SSG 原选帧</p></div><label class="small"><input type="checkbox" id="showMask"> 分割覆盖</label></div>
+      <div id="frameView"><img id="frameImage" alt="当前输入RGB帧"><img id="maskImage" alt="预测实例分割覆盖" hidden><svg id="boxOverlay" aria-label="可点击的实例框"></svg></div>
+      <div id="frameStrip" aria-label="选择输入帧"></div><div class="frame-note" id="frameNote">点击实例框可筛选相关对象对</div>
+    </article>
+  </section>
+  <section class="panel relation-panel"><div class="panel-head"><div><h2>逐对象对比较</h2><p>有向关系：主体 → 客体。点击一行，在点云和输入帧中定位两个实例。</p></div><div class="threshold"><label for="threshold">显示阈值 <b id="thresholdValue">0.50</b></label><input id="threshold" type="range" min="0" max="1" step="0.01" value="0.5"></div></div>
+    <div class="filters"><label><span>结果</span><select id="filterSelect"><option value="all">全部对象对</option><option value="different">版本间预测不同</option><option value="bc-label">B/C 标签不同（忽略阈值）</option><option value="bc-scores">B/C 分数差异优先</option><option value="error">C 的错误 / 漏检</option><option value="positive">仅标注正关系</option></select></label><label><span>实例</span><select id="objectSelect"><option value="all">全部实例</option></select></label><label class="search"><input id="search" placeholder="搜索实例编号、类别或关系…" aria-label="搜索对象对"></label><label><input type="checkbox" id="hideParts"> 隐藏 same part</label><button class="text-button" id="clearSelection">清除选中</button><span id="rowCount"></span></div>
+    <div class="table-scroll"><table><thead><tr><th>主体 → 客体</th><th>参考标注（见上方来源）</th><th><span class="model-letter a">A</span> 发布权重</th><th><span class="model-letter b">B</span> 二维微调</th><th><span class="model-letter c">C</span> 三维适配</th></tr></thead><tbody id="relations"></tbody></table></div>
+    <div class="table-foot"><span class="dot correct"></span> 正确 <span class="dot wrong"></span> 谓词错误 / 误报 <span class="dot miss"></span> 低于阈值 <span class="dot uncovered"></span> 未生成候选 <span class="foot-right">top-1 召回不随显示阈值变化；分数未校准。</span></div>
+  </section>
+  <section class="bottom-grid"><article class="panel"><div class="panel-head"><div><h2>选中关系的证据</h2><p id="pairTitle">选择上方对象对，查看八种关系的分数。</p></div></div><div id="pairDetail" class="pair-detail"><div class="empty">点击关系表中的一行</div></div></article><article class="panel"><div class="panel-head"><div><h2>训练过程</h2><p>相同采样顺序 · 同一损失 · 冻结 DINO</p></div><div class="chart-legend"><span class="b">● B 二维</span><span class="c">● C 三维</span></div></div><div id="lossChart"></div><div class="chart-foot">A 使用发布权重，没有训练曲线。曲线为每次参数更新的总损失。</div></article></section>
+  <details class="method"><summary>实验设置、指标含义与结果来源</summary><div id="methodContent"></div></details>
+  <footer><span>RelateAnything_3D · 最小适配实验</span><span>共享实例几何 / 独立关系预测 / 原始帧证据</span></footer>
+</main><script type="module" src="app.js"></script>
+</body></html>

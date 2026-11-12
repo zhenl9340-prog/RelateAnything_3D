@@ -1,0 +1,272 @@
+{
+  "scene_id": "6bde60ba-9162-246f-8eaf-b462f3cf6234",
+  "split": "train",
+  "source_prediction": "/workspace/outputs/compact_views_20260929/scenes/6bde60ba-9162-246f-8eaf-b462f3cf6234/prediction",
+  "frame_ids": [
+    11,
+    12,
+    15,
+    16,
+    26,
+    65,
+    67,
+    68
+  ],
+  "classes": [
+    "wall",
+    "floor",
+    "cabinet",
+    "bed",
+    "chair",
+    "sofa",
+    "table",
+    "door",
+    "window",
+    "bookshelf",
+    "picture",
+    "counter",
+    "desk",
+    "curtain",
+    "refridgerator",
+    "shower curtain",
+    "toilet",
+    "sink",
+    "bathtub",
+    "otherfurniture"
+  ],
+  "predicates": [
+    "attached to",
+    "build in",
+    "connected to",
+    "hanging on",
+    "part of",
+    "standing on",
+    "supported by",
+    "same part"
+  ],
+  "nodes": [
+    {
+      "pred_id": 2,
+      "gt_id": 11,
+      "label": "table",
+      "bbox3d": [
+        [
+          -0.04632079601287842,
+          -0.2756307125091553,
+          0.21613602340221405
+        ],
+        [
+          0.17212818562984467,
+          0.029916495084762573,
+          0.552758052945137
+        ]
+      ]
+    },
+    {
+      "pred_id": 3,
+      "gt_id": 10,
+      "label": "chair",
+      "bbox3d": [
+        [
+          -0.31081101298332214,
+          -0.7088748216629028,
+          0.45227667689323425
+        ],
+        [
+          0.13883811235427856,
+          0.09879529476165771,
+          0.8486807644367218
+        ]
+      ]
+    }
+  ],
+  "relationships": [],
+  "view_boxes": {
+    "0": [
+      {
+        "pred_id": 2,
+        "box": [
+          210,
+          0,
+          504,
+          209
+        ]
+      }
+    ],
+    "1": [
+      {
+        "pred_id": 2,
+        "box": [
+          219,
+          0,
+          504,
+          164
+        ]
+      }
+    ],
+    "3": [
+      {
+        "pred_id": 3,
+        "box": [
+          495,
+          0,
+          501,
+          7
+        ]
+      }
+    ],
+    "4": [
+      {
+        "pred_id": 2,
+        "box": [
+          312,
+          0,
+          495,
+          18
+        ]
+      }
+    ],
+    "5": [
+      {
+        "pred_id": 2,
+        "box": [
+          151,
+          0,
+          318,
+          159
+        ]
+      },
+      {
+        "pred_id": 3,
+        "box": [
+          0,
+          91,
+          166,
+          256
+        ]
+      }
+    ],
+    "6": [
+      {
+        "pred_id": 2,
+        "box": [
+          192,
+          0,
+          355,
+          110
+        ]
+      },
+      {
+        "pred_id": 3,
+        "box": [
+          19,
+          5,
+          199,
+          184
+        ]
+      }
+    ],
+    "7": [
+      {
+        "pred_id": 2,
+        "box": [
+          215,
+          0,
+          357,
+          68
+        ]
+      },
+      {
+        "pred_id": 3,
+        "box": [
+          27,
+          0,
+          209,
+          139
+        ]
+      }
+    ]
+  },
+  "gt_relationships": [
+    [
+      2,
+      1,
+      "attached to"
+    ],
+    [
+      3,
+      1,
+      "attached to"
+    ],
+    [
+      4,
+      1,
+      "attached to"
+    ],
+    [
+      5,
+      1,
+      "standing on"
+    ],
+    [
+      6,
+      13,
+      "attached to"
+    ],
+    [
+      7,
+      1,
+      "attached to"
+    ],
+    [
+      8,
+      1,
+      "standing on"
+    ],
+    [
+      9,
+      1,
+      "standing on"
+    ],
+    [
+      10,
+      1,
+      "standing on"
+    ],
+    [
+      12,
+      2,
+      "attached to"
+    ],
+    [
+      12,
+      3,
+      "attached to"
+    ],
+    [
+      12,
+      4,
+      "attached to"
+    ],
+    [
+      12,
+      7,
+      "attached to"
+    ],
+    [
+      13,
+      1,
+      "standing on"
+    ],
+    [
+      13,
+      2,
+      "attached to"
+    ]
+  ],
+  "coordinate_frame": "IGGT_native",
+  "geometry_alignment": "none",
+  "input_scope": "inherited_GT_filtered_predicted_instance_subgraph",
+  "GT_assisted_selection": true,
+  "source_manifest_sha256": "dadc88f15d7a2cd7146783d2128fa92013cbcb2f3c9428d55c2cf825893ab67e"
+}
